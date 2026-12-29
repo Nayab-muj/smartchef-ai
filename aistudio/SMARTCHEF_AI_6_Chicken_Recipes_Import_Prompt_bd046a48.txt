@@ -1,0 +1,209 @@
+SMARTCHEF AI – IMPORT 6 COMPLETE CHICKEN RECIPES
+
+TASK Add the six complete recipes below to the existing SMARTCHEF AI
+recipe database using the existing Admin Recipe Management system.
+
+IMPORTANT: - Do not invent, replace, or fetch recipes from the
+internet. - Use the exact recipe information in this prompt. - Check for
+duplicates before inserting. - Do not delete or modify unrelated
+existing recipes. - Do not bypass admin authentication. If admin setup
+is not complete, stop and tell the user to complete /admin first. - Save
+each recipe as a separate database record. - Map the fields to the
+project’s existing database schema. Do not create a new schema unless
+absolutely necessary. - Ensure “Chicken” is available as a category in
+the Admin form dropdown if the current UI uses a fixed category list. -
+After saving, retrieve each record from the database and verify the
+saved values. - Do not claim success unless the database writes and
+read-back checks actually pass.
+
+RECIPE 1: CHICKEN DUM BIRYANI
+
+Category: Chicken Difficulty: Medium Preparation time: 30 minutes
+Cooking time: 45 minutes Total time: 75 minutes Servings: 4
+
+Ingredients: - Chicken: 500 g - Basmati rice: 2 cups - Onion: 3 medium,
+thinly sliced - Tomato: 2 medium - Curd: 1/2 cup - Ginger-garlic paste:
+2 tbsp - Green chillies: 3 - Mint leaves: 1/2 cup - Coriander leaves:
+1/2 cup - Biryani masala: 2 tbsp - Red chilli powder: 1 tsp - Turmeric:
+1/2 tsp - Garam masala: 1/2 tsp - Lemon juice: 1 tbsp - Oil and ghee: 4
+tbsp total - Salt: as needed - Whole spices: bay leaf, cinnamon, cloves
+and cardamom
+
+Instructions: 1. Wash the basmati rice and soak it for 30 minutes. 2.
+Mix the chicken with curd, ginger-garlic paste, red chilli powder,
+turmeric, biryani masala, lemon juice and salt. 3. Cover and marinate
+the chicken in the refrigerator for 30 minutes. 4. Fry the sliced onions
+until golden brown; reserve some for layering. 5. Add tomatoes, green
+chillies and whole spices to the pan. 6. Add the marinated chicken and
+cook until partly done. 7. In a separate pot, boil the rice until
+approximately 70% cooked, then drain it. 8. Layer the rice over the
+chicken. Add fried onions, mint, coriander leaves and ghee. 9. Cover
+tightly and cook on low heat until the rice and chicken are fully
+cooked. 10. Rest briefly, gently mix and serve.
+
+Serving suggestions: Serve with raita and salad.
+
+Food safety notes: Keep marinating chicken refrigerated. Cook chicken
+thoroughly to an internal temperature of 74°C (165°F). Avoid
+cross-contamination between raw chicken and ready-to-eat foods.
+
+RECIPE 2: BUTTER CHICKEN
+
+Category: Chicken Difficulty: Medium Preparation time: 25 minutes
+Cooking time: 30 minutes Total time: 55 minutes Servings: 4
+
+Ingredients: - Boneless chicken: 500 g - Curd: 1/2 cup - Ginger-garlic
+paste: 1 tbsp - Kashmiri chilli powder: 1 tsp - Turmeric: 1/4 tsp -
+Tomato: 4 medium - Butter: 3 tbsp - Fresh cream: 1/4 cup - Cashews: 12 -
+Garam masala: 1/2 tsp - Kasuri methi: 1 tsp - Sugar: 1/2 tsp
+(optional) - Salt: as needed
+
+Instructions: 1. Mix the chicken with curd, ginger-garlic paste,
+Kashmiri chilli powder, turmeric and salt. 2. Cover and marinate in the
+refrigerator for 30 minutes. 3. Cook the chicken in a pan until fully
+cooked. 4. Boil the tomatoes and cashews until soft. 5. Allow them to
+cool, then blend into a smooth paste. 6. Heat butter in a pan and add
+the tomato-cashew paste. 7. Add garam masala and salt; cook the gravy
+until it thickens. 8. Add the cooked chicken and simmer for 5–7 minutes.
+9. Add cream and crushed kasuri methi. 10. Mix gently and serve.
+
+Serving suggestions: Serve with butter naan, roti or rice.
+
+Food safety notes: Keep marinating chicken refrigerated and cook it to
+an internal temperature of 74°C (165°F). Refrigerate leftovers promptly.
+
+RECIPE 3: CHICKEN TIKKA MASALA
+
+Category: Chicken Difficulty: Medium Preparation time: 30 minutes
+Cooking time: 35 minutes Total time: 65 minutes Servings: 4
+
+Ingredients: - Boneless chicken: 500 g - Curd: 1/2 cup - Ginger-garlic
+paste: 1 tbsp - Red chilli powder: 1 tsp - Turmeric: 1/4 tsp - Garam
+masala: 1 tsp - Onion: 2 medium - Tomato puree: 1 cup - Fresh cream: 1/4
+cup - Butter: 2 tbsp - Coriander powder: 1 tsp - Cumin powder: 1/2 tsp -
+Salt: as needed - Oil: 2 tbsp
+
+Instructions: 1. Mix chicken with curd, ginger-garlic paste, chilli
+powder, turmeric and salt. 2. Cover and marinate in the refrigerator for
+30 minutes. 3. Cook the chicken in a pan until fully cooked and lightly
+browned. 4. Heat oil and butter in another pan. 5. Add chopped onions
+and cook until soft. 6. Add tomato puree, coriander powder, cumin powder
+and garam masala. 7. Cook until the gravy thickens. 8. Add the cooked
+chicken. 9. Add cream and simmer for 5 minutes. 10. Garnish with
+coriander leaves and serve.
+
+Serving suggestions: Serve with naan or jeera rice.
+
+Food safety notes: Keep raw chicken separate from other ingredients and
+cook it to an internal temperature of 74°C (165°F).
+
+RECIPE 4: CHICKEN KORMA
+
+Category: Chicken Difficulty: Medium Preparation time: 20 minutes
+Cooking time: 35 minutes Total time: 55 minutes Servings: 4
+
+Ingredients: - Chicken: 500 g - Onion: 2 medium - Curd: 1/2 cup -
+Ginger-garlic paste: 1 tbsp - Cashews: 15 - Green chillies: 2 -
+Coriander powder: 1 tsp - Garam masala: 1/2 tsp - Cinnamon: 1 small
+stick - Cardamom: 3 - Cloves: 3 - Oil or ghee: 3 tbsp - Salt: as
+needed - Water: approximately 1 cup
+
+Instructions: 1. Soak the cashews in warm water and blend into a smooth
+paste. 2. Heat oil or ghee in a pan. 3. Add cinnamon, cardamom and
+cloves. 4. Add sliced onions and cook until golden. 5. Add ginger-garlic
+paste and green chillies. 6. Add chicken and cook for a few minutes. 7.
+Add curd, coriander powder and salt. 8. Add cashew paste and
+approximately 1 cup of water. 9. Cover and cook until the chicken is
+completely tender and cooked through. 10. Add garam masala, mix gently
+and serve.
+
+Serving suggestions: Serve with roti, naan or pulao.
+
+Food safety notes: Keep raw chicken refrigerated until cooking and cook
+thoroughly to an internal temperature of 74°C (165°F).
+
+RECIPE 5: CHICKEN 65
+
+Category: Chicken Difficulty: Medium Preparation time: 20 minutes
+Cooking time: 25 minutes Total time: 45 minutes Servings: 4
+
+Ingredients: - Boneless chicken: 500 g - Ginger-garlic paste: 1 tbsp -
+Red chilli powder: 1 tsp - Turmeric: 1/4 tsp - Curd: 2 tbsp - Cornflour:
+3 tbsp - Rice flour: 2 tbsp - Egg: 1 (optional) - Lemon juice: 1 tbsp -
+Curry leaves: 2 sprigs - Green chillies: 2 - Salt: as needed - Oil: for
+frying
+
+Instructions: 1. Cut the chicken into bite-sized pieces. 2. Mix chicken
+with ginger-garlic paste, chilli powder, turmeric, curd, lemon juice and
+salt. 3. Add cornflour, rice flour and the optional egg. 4. Mix until
+the chicken is evenly coated. 5. Cover and refrigerate for 20 minutes.
+6. Heat oil in a deep pan. 7. Fry the chicken in small batches until
+crisp and fully cooked. 8. Drain excess oil. 9. In another pan, lightly
+sauté curry leaves and green chillies. 10. Add the fried chicken and
+toss gently.
+
+Serving suggestions: Serve with onion rings and lemon wedges.
+
+Food safety notes: Use care around hot oil. Cook chicken to an internal
+temperature of 74°C (165°F). Do not leave hot oil unattended.
+
+RECIPE 6: CHICKEN PULAO
+
+Category: Chicken Difficulty: Easy Preparation time: 20 minutes Cooking
+time: 35 minutes Total time: 55 minutes Servings: 4
+
+Ingredients: - Chicken: 500 g - Basmati rice: 2 cups - Onion: 2 medium -
+Ginger-garlic paste: 1 tbsp - Green chillies: 2 - Curd: 1/4 cup - Mint
+leaves: 1/4 cup - Coriander leaves: 1/4 cup - Cinnamon: 1 small stick -
+Cardamom: 3 - Cloves: 3 - Bay leaf: 1 - Garam masala: 1/2 tsp - Oil or
+ghee: 3 tbsp - Water: approximately 3 cups, adjusted for the rice and
+cooking method - Salt: as needed
+
+Instructions: 1. Wash the rice and soak for 20 minutes. 2. Heat oil or
+ghee in a pot. 3. Add cinnamon, cardamom, cloves and bay leaf. 4. Add
+sliced onions and sauté until golden. 5. Add ginger-garlic paste and
+green chillies. 6. Add chicken, curd, mint and coriander leaves. 7. Add
+garam masala and salt. 8. Cook the chicken until partly done. 9. Add
+drained rice and measured water. 10. Cover and cook on low heat until
+the rice is fluffy and the chicken is completely cooked. 11. Rest for 5
+minutes before serving.
+
+Serving suggestions: Serve with cucumber raita.
+
+Food safety notes: Keep raw chicken refrigerated and cook it to an
+internal temperature of 74°C (165°F). Ensure the chicken is fully cooked
+before serving.
+
+IMPORT AND VERIFICATION CHECKLIST
+
+1.  Confirm admin authentication. If not authenticated, stop and ask the
+    user to complete setup at /admin.
+2.  Check the database for each recipe name and avoid duplicate
+    insertion.
+3.  Confirm the Chicken category is accepted by the backend and
+    available in the Admin form dropdown. Add the category option if
+    required, without changing unrelated categories.
+4.  Insert each missing recipe as its own record using the existing
+    schema.
+5.  Read all six records back from the database after insertion.
+6.  Verify recipe names, ingredients, quantities, timings, servings,
+    difficulty, instructions and safety notes.
+7.  Test chatbot retrieval with these questions:
+    -   How do I make Chicken Dum Biryani?
+    -   Give me the ingredients for Butter Chicken.
+    -   How much chicken is needed for Chicken Korma?
+    -   Explain how to prepare Chicken 65.
+    -   How long does Chicken Pulao take?
+    -   Show me all available chicken recipes.
+8.  The chatbot must answer only from these saved recipe records and
+    must not use internet sources or invent missing details.
+9.  Report the number added, duplicates skipped, records verified and
+    any failures.
+
+FINAL RESPONSE FORMAT: - Recipes added: [number] - Duplicates skipped:
+[number] - Successfully saved recipe names: [list] - Database read-back
+verification: [pass/fail] - Chatbot retrieval tests: [pass/fail per
+question] - Remaining issues: [list]
+
+Do not claim that recipes were added unless database insertion and
+read-back verification both succeeded.
